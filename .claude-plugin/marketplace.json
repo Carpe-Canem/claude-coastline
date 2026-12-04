@@ -1,0 +1,14 @@
+{
+  "name": "claude-coastline",
+  "description": "Coastline, an animated sea coast theme for Claude Code.",
+  "owner": {
+    "name": "Carpe-Canem",
+    "url": "https://github.com/Carpe-Canem"
+  },
+  "plugins": [
+    {
+      "name": "coastline",
+      "source": "./"
+    }
+  ]
+}

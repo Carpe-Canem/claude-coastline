@@ -1,0 +1,17 @@
+{
+  "name": "coastline",
+  "version": "0.1.0",
+  "description": "Coastline theme: a sandy sea coast in light mode, a moonlit sea in dark. While Claude works, the lighthouse lamp lights and its beam sweeps the sky, whitecaps break on the swell, tool calls send gulls or shooting stars across the sky, and a fog bank rolls in as the context fills.",
+  "author": {
+    "name": "Carpe-Canem",
+    "url": "https://github.com/Carpe-Canem"
+  },
+  "homepage": "https://github.com/Carpe-Canem/claude-coastline",
+  "repository": "https://github.com/Carpe-Canem/claude-coastline",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "sea"
+  ]
+}
